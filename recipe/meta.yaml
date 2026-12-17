@@ -3,7 +3,7 @@
 
 package:
   name: r-kableextra
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0bb002ac3151fdfe1cf9e2482c449710b620674a698e10d7a3f0e7242e90eb08
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
